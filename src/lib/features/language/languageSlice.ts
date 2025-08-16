@@ -1,6 +1,6 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 
-export type Language = "enUS" | "deDE" | "ruRU";
+export type Language = "enUS" | "deDE" | "ruRU" | "ptBR";
 
 export interface LanguageState {
   language: Language;
@@ -11,9 +11,9 @@ const getInitialState = (): Language => {
     const storedLanguage = localStorage.getItem(
       "ui-language"
     ) as Language | null;
-    return storedLanguage || "enUS";
+    return storedLanguage || "ptBR";
   }
-  return "enUS";
+  return "ptBR";
 };
 
 const initialState: LanguageState = {

@@ -30,7 +30,7 @@ const Index: React.FC = () => {
                 <div className="absolute inset-0 rounded-full bg-gradient-to-br from-wander-yellow to-wander-accent/80 flex items-center justify-center">
                   <Image
                     src="/logo_guide.svg"
-                    alt="UrbanIQ Explorer"
+                    alt="Niteroi Explorer"
                     width={600}
                     height={600}
                   />
@@ -42,7 +42,7 @@ const Index: React.FC = () => {
             <div>
               <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
                 <span className="text-explorer-yellow text-shadow-md text-shadow-gray-700">
-                  UrbanIQ
+                  Niteroi
                 </span>{" "}
                 Explorer
               </h1>
