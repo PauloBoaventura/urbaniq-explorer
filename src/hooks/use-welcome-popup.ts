@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const WELCOME_POPUP_KEY = "urbaniq-welcome-popup-seen";
+const WELCOME_POPUP_KEY = "niteroi-welcome-popup-seen";
 
 export const useWelcomePopup = () => {
   const [isOpen, setIsOpen] = useState(false);

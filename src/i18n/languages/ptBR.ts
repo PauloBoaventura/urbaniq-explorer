@@ -1,0 +1,111 @@
+export const ptBR = {
+  auth: {
+    signInAccount: "Entrar na sua conta",
+    createAccount: "Criar uma conta",
+    demoLogin: "Login Demo",
+    demoLoginDescription: "Logado como usuário demo",
+    errorDemoLogin: "Erro ao fazer login como usuário demo",
+    signInAsDemoUser: "Entrar como usuário demo",
+  },
+  index: {
+    tagline: "Seu guia inteligente para descobrir destinos fascinantes da cidade",
+    cta: "Vamos começar!",
+    features: {
+      title: "Funcionalidades",
+      list: [
+        "Converse com nossa IA para criar tours personalizados",
+        "Explore destinos urbanos selecionados",
+        "Salve seus tours favoritos para depois",
+        "Obtenha insights locais e joias escondidas",
+      ],
+    },
+    copyright: "Todos os direitos reservados.",
+    terms: "Termos",
+    privacy: "Privacidade",
+    help: "Ajuda",
+  },
+  chat: {
+    changeLanguage: "Mudar idioma",
+    askGuide: "Pergunte ao seu guia...",
+    assist: "Olá! Como posso ajudá-lo hoje?",
+    travelAssistant: "Assistente de viagem",
+    travelAssistantDescription:
+      "Pergunte-me sobre seus planos de viagem! Vou ajudá-lo a planejar sua viagem!",
+    welcome: {
+      title: "Bem-vindo ao Niteroi Explorer! 🌍",
+      subtitle: "Seu companheiro de viagem com inteligência artificial",
+      feature1: {
+        title: "Chat multilíngue",
+        description:
+          "Posso responder no seu idioma preferido. Faça perguntas em qualquer idioma!",
+      },
+      feature2: {
+        title: "Tours localizados",
+        description:
+          "Mude o idioma do aplicativo para receber tours e conteúdo adaptados à sua região.",
+      },
+      getStarted: "Começar",
+      skipTour: "Pular tour",
+    },
+  },
+  newTour: {
+    createNewTour: "Criar novo tour",
+    createNewTourDescription: "Gere um itinerário de viagem personalizado",
+    destination: "Destino",
+    destinationDescription:
+      "Diga-nos onde você gostaria de explorar e criaremos um tour personalizado para você.",
+    generateTour: "Gerar tour",
+    generating: "Gerando...",
+    success: "Tour gerado com sucesso",
+    fail: "Houve um erro ao gerar o tour",
+    create: "Criar novo tour",
+    whereTo: "Para onde você quer ir?",
+    whereToDescription:
+      "Digite uma cidade e país para gerar um itinerário de tour personalizado.",
+    city: "Cidade",
+    cityPlaceholder: "ex. Rio de Janeiro",
+    country: "País",
+    countryPlaceholder: "ex. Brasil",
+    popularDestinations: "Destinos populares",
+  },
+  tours: {
+    yourTours: "Seus tours",
+    discoverAndManage: "Descubra e gerencie seus itinerários de viagem",
+    searchTours: "Buscar tours",
+    searchToursDescription: "Encontre seus tours salvos por cidade, país ou título.",
+    searchToursPlaceholder: "Buscar por cidade, país ou título",
+    noToursFound: "Nenhum tour encontrado.",
+    createNewTour: "Criar novo tour",
+    tryDifferentSearchTerm: "Tente um termo de busca diferente ou crie um novo tour.",
+    youHavenToursYet: "Você ainda não criou nenhum tour. Comece a explorar!",
+  },
+  tourDetail: {
+    backToTours: "Voltar aos tours",
+    noTourFound: "Tour não encontrado",
+    saveToFavorites: "Salvar nos favoritos",
+    shareTour: "Compartilhar tour",
+    loadingImage: "Carregando imagem...",
+  },
+  profile: {
+    profile: "Perfil",
+    loggedOutSuccessfully: "Logout realizado com sucesso",
+    switchTheme: "Mudar tema",
+    accountActions: "Ações da conta",
+    logOut: "Sair",
+    demoUser: "Usuário demo",
+    requestsRemaining: "solicitações restantes",
+    resetsIn: "Reinicia em",
+  },
+  nav: {
+    chat: "Chat",
+    newTour: "Novo tour",
+    tours: "Tours",
+    profile: "Perfil",
+  },
+  errors: {
+    cityCountryEmpty: "Por favor, digite a cidade e o país",
+    pageNotFound: "Ops! Página não encontrada",
+    returnToHome: "Voltar ao início",
+    error: "Algo deu errado",
+  },
+};

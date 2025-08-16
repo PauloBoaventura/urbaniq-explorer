@@ -7,6 +7,7 @@ import React, {
 import { enUS } from "./languages/enUS";
 import { deDE } from "./languages/deDE";
 import { ruRU } from "./languages/ruRU";
+import { ptBR } from "./languages/ptBR";
 import { useAppDispatch, useAppSelector } from "@/hooks/redux-hooks";
 import { setLanguage } from "@/lib/features";
 import type { Language } from "@/lib/features";
@@ -23,6 +24,7 @@ const translations = {
   enUS,
   deDE,
   ruRU,
+  ptBR,
 };
 
 const LanguageContext = createContext<LanguageContextType | undefined>(
