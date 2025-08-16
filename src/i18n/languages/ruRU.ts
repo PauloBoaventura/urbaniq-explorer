@@ -23,7 +23,7 @@ export const ruRU = {
     copyright: "Все права защищены.",
     terms: "Условия",
     privacy: "Конфиденциальность",
-    help: "Помощь",
+    help: "По��ощь",
   },
   chat: {
     changeLanguage: "Сменить язык",
@@ -33,7 +33,7 @@ export const ruRU = {
     travelAssistantDescription:
       "Спросите меня о ваших путешествиях! Я помогу вам спланировать вашу поездку!",
     welcome: {
-      title: "Добро пожаловать в UrbanIQ Explorer! 🌍",
+      title: "Добро пожаловать в Niteroi Explorer! 🌍",
       subtitle: "Ваш ИИ-помощник для путешествий",
       feature1: {
         title: "Многоязычный чат",
@@ -71,7 +71,7 @@ export const ruRU = {
   },
   tours: {
     yourTours: "Ваши поездки",
-    discoverAndManage: "Открывайте и управляйте своими путешествиями",
+    discoverAndManage: "Откр��вайте и управляйте своими путешествиями",
     searchTours: "Поиск поездок",
     searchToursDescription:
       "Найдите ваши сохраненные поездки по городу, стране или названию.",

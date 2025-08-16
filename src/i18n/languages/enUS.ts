@@ -32,7 +32,7 @@ export const enUS = {
     travelAssistantDescription:
       "Ask me about your travel plans! I'll help you plan your trip!",
     welcome: {
-      title: "Welcome to UrbanIQ Explorer! 🌍",
+      title: "Welcome to Niteroi Explorer! 🌍",
       subtitle: "Your AI-powered travel companion",
       feature1: {
         title: "Multilingual Chat",

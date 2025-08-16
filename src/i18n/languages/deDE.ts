@@ -32,7 +32,7 @@ export const deDE = {
     travelAssistantDescription:
       "Fragen Sie mich nach Ihren Reiseplänen! Ich helfe Ihnen, Ihre Reise zu planen!",
     welcome: {
-      title: "Willkommen bei UrbanIQ Explorer! 🌍",
+      title: "Willkommen bei Niteroi Explorer! 🌍",
       subtitle: "Ihr KI-gestützter Reisebegleiter",
       feature1: {
         title: "Mehrsprachiger Chat",
