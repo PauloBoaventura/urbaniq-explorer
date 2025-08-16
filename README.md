@@ -1,17 +1,17 @@
-# UrbanIQ Explorer
+# Niteroi Explorer
 
-UrbanIQ Explorer is an AI-powered city guide application that helps users discover interesting places and plan personalized city tours.
+Niteroi Explorer is an AI-powered city guide application that helps users discover interesting places and plan personalized city tours.
 
-Hosting: [Live Demo](https://nextjs-urbaniq-explorer.vercel.app/chat)
+Hosting: [Live Demo](https://nextjs-niteroi-explorer.vercel.app/chat)
 
 ## Features
 
 - **AI-Powered Chat Interface**: Chat with an AI travel assistant to get personalized recommendations
-- **Multilingual Tour Creation**: Generate custom tours based on your preferences in English, German, or Russian
+- **Multilingual Tour Creation**: Generate custom tours based on your preferences in Portuguese, English, German, or Russian
 - **Tour History**: Browse and revisit your saved tours with search functionality
 - **Responsive Design**: Fully functional on both desktop and mobile devices
 - **User Authentication**: Secure user authentication and profile management with Clerk (including demo user access)
-- **Internationalization**: Support for multiple languages (English, German, Russian)
+- **Internationalization**: Support for multiple languages (Portuguese, English, German, Russian)
 - **Persistent Storage**: Tour data stored in MongoDB
 - **Theme Support**: Light and dark mode with system preference detection
 - **External Image Integration**: Unsplash API integration for city images
@@ -55,8 +55,8 @@ Hosting: [Live Demo](https://nextjs-urbaniq-explorer.vercel.app/chat)
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/urbaniq-explorer.git
-   cd urbaniq-explorer
+   git clone https://github.com/yourusername/niteroi-explorer.git
+   cd niteroi-explorer
    ```
 
 2. Install dependencies:
